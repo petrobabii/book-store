@@ -6,6 +6,7 @@ import './App.css';
 import AllComponents from './components/AllComponents';
 import Orders from './pages/Orders';
 import Admin from './pages/Admin';
+import AiAssistant from './components/AiAssistant';
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
             <Route path="/admin" element={<Admin />} />
           </Routes>
         </Container>
+        <AiAssistant />
       </div>
     </Router>
   );
